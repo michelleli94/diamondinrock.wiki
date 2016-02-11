@@ -21,21 +21,22 @@ o	Documentation
 * OS: CentOS 6.5
 * https://www.centos.org/ 
 * For local experiment
-* * You can use a Linux like machine (for example, Mac), or setup a VM that host a Linux like operating system
+** You can use a Linux like machine (for example, Mac), or setup a VM that host a Linux like operating system
 # Technologies in consideration
-* Web Server: NGINX
-* *  https://www.nginx.com/
-* GUI
-* * Bootstrap
-* * HTML5
-* * CSS3
-* * Jquery
-* * JavaScript
-* * AJAX
-* * REACT
-* Backend
-* * Django/Python
-* * https://www.djangoproject.com/
-* * https://www.python.org/
-* * MySQL
+## Web Server:
+* NGINX
+**  https://www.nginx.com/
+## GUI
+** Bootstrap
+** HTML5
+** CSS3
+** Jquery
+** JavaScript
+** AJAX
+** REACT
+## Backend
+* Django/Python
+** https://www.djangoproject.com/
+** https://www.python.org/
+* MySQL
 
