@@ -9,10 +9,10 @@ Please refer to the link below for more detail of the practice project
 https://github.com/Crazycheng/wechat
 # Development environment
 ## Project Management: GitHub
-* https://github.com/
-* Source Control
-* Task Control
-* Documentation
+##* https://github.com/
+##* Source Control
+##* Task Control
+##* Documentation
 ## Platform
 * We will initially use https://aliyun.com. When the project matures a bit more, might move to https://aws.amazon.com/
 * OS: CentOS 6.5
