@@ -85,17 +85,17 @@ yum install mysql-devel
 ## start mysql server with default config
 service mysqld start  
 
-# find temporary root password for mysql
+## find temporary root password for mysql
 grep 'temporary password' /var/log/mysqld.log  
 
-# use mysql client to change root password
+## use mysql client to change root password
 mysql -uroot -p  
 ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass4!';  
 
-# start virtualdev
+## start virtualdev
 pip install MySQL-python  
 
-# change Django project setting
+## change Django project setting
 DATABASES = {  
     'default': {  
         'ENGINE': 'django.db.backends.mysql',   
@@ -107,11 +107,11 @@ DATABASES = {
     }  
 }  
 
-# migrate again with new setting
+## migrate again with new setting
 python manage.py migrate  
 
-# create the supseruser so that it is available in MySQL database
+## create the supseruser so that it is available in MySQL database
 python manage.py createsuperuser  
 
-# start up the server
+## start up the server
 python manage.py runserver 0.0.0.0:8000  
