@@ -7,7 +7,7 @@ yum groupinstall development
 yum install zlib2-devel openssl-devel sqlite-devel bzip2-devel python-devel openssl-devel openssl-perl libjpeg-turbo libjpeg-turbo-devel zlib-devel giflib ncurses-devel gdbm-devel xz-devel tkinter readline-devel tk tk-devel kernel-headers glibc libpng gcc-c++  
 
 # Get the python version you would like to install that supports Django version
-* For example, 3.3.5
+* For example, 3.3.5  
 wget 'http://www.python.org/ftp/python/3.3.5/Python-3.3.5.tgz'  
 tar -xzf 'Python-3.3.5.tgz'  
 cd ./Python-3.3.5  
