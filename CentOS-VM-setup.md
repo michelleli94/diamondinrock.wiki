@@ -73,6 +73,7 @@ https://docs.djangoproject.com/en/1.8/intro/tutorial01/
 
 # MySQL
 * Follow instructions in http://dev.mysql.com/doc/refman/5.7/en/linux-installation-yum-repo.html  
+
 ## install repo
 yum localinstall  mysql57-community-release-el6-7.noarch.rpm  
 
