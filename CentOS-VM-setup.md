@@ -18,10 +18,10 @@ ln -s /usr/local/bin/python3.3 /usr/bin/python3.3
 echo "/usr/local/lib/python3.3" > /etc/ld.so.conf.d/python33.conf  
 echo "/usr/local/lib" >> /etc/ld.so.conf.d/python33.conf  
 
-# optionally download apache
+# (Optional) download apache
 yum install httpd mod_ssl httpd-devel  
 
-# optionally compile mod_wsgi if necessary
+# (Optional) compile mod_wsgi if necessary
 wget "https://github.com/GrahamDumpleton/mod_wsgi/archive/4.2.8.tar.gz"  
 tar -xzf '4.2.8.tar.gz'  
 cd ./mod_wsgi-4.2.8  
@@ -33,7 +33,8 @@ make install
 install python-pip  
 pip install virtualenv  
 
-# create virtualenv with the python version you like, for example python2.7  
+# create virtualenv
+* With the python version you like, for example python2.7  
 mkdir ~/newproject  
 cd ~/newproject  
 virtualenv newenv --python=python2.7  
@@ -60,8 +61,8 @@ python manage.py migrate
 python manage.py createsuperuser  
 
 # start the server
-# MAKE SURE THAT THE FIREWALL RULE DOES NOT BLOCK ACCESS TO port 8000,
-# otherwise it will NOT be accessible outside of the VM
+**MAKE SURE THAT THE FIREWALL RULE DOES NOT BLOCK ACCESS TO port 8000,  **
+otherwise it will NOT be accessible outside of the VM  
 python manage.py runserver 0.0.0.0:8000  
 
 # start the app
@@ -71,17 +72,17 @@ python manage.py startapp polls
 https://docs.djangoproject.com/en/1.8/intro/tutorial01/  
 
 # MySQL
-# Follow instructions in http://dev.mysql.com/doc/refman/5.7/en/linux-installation-yum-repo.html
-# install repo
+* Follow instructions in http://dev.mysql.com/doc/refman/5.7/en/linux-installation-yum-repo.html  
+## install repo
 yum localinstall  mysql57-community-release-el6-7.noarch.rpm  
 
-# install mysql community server
+## install mysql community server
 yum install mysql-community-server  
 
-# install mysql-devel so that you can download and compile mysql-python in virtualdev environment
+## install mysql-devel so that you can download and compile mysql-python in virtualdev environment
 yum install mysql-devel  
 
-# start mysql server with default config
+## start mysql server with default config
 service mysqld start  
 
 # find temporary root password for mysql
